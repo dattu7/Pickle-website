@@ -3,7 +3,7 @@
 import { MessageCircle } from 'lucide-react';
 
 export default function ShareOrderBtn({ order }: { order: any }) {
-    const phoneNumber = '919876543210'; // Replace with actual business number
+    const phoneNumber = '919553433330';
 
     const handleShare = () => {
         const message = `*New Order #${order.id}*

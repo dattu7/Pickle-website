@@ -72,5 +72,68 @@ export const en = {
         nonVeg: "Non-Veg Pickles",
         podis: "Podis (Powders)",
         view: "View"
+    },
+    home: {
+        eyebrow: "Handcrafted in West Godavari",
+        explore: "Explore the Collection",
+        whyEyebrow: "Why Choose Us",
+        scroll: "Scroll",
+        since: "Generations",
+        sinceLabel: "Family Recipe",
+        tagFresh: "Made fresh to order",
+        tagNatural: "No preservatives",
+        stats: {
+            customers: "Happy Customers",
+            varieties: "Pickle Varieties",
+            natural: "Natural",
+            family: "Family Recipe"
+        }
+    },
+    process: {
+        eyebrow: "Our Craft",
+        title: "From our fields to your table",
+        subtitle: "Every jar follows the same slow, honest process our family has trusted for generations.",
+        harvest: { title: "Handpicked Harvest", desc: "Raw mangoes, gongura and fresh produce picked at peak season from Godavari farms." },
+        sundry: { title: "Sun-Dried Spices", desc: "Chillies, mustard and fenugreek dried on our terraces under the Andhra sun." },
+        grind: { title: "Stone-Ground Masala", desc: "Spices ground in small batches on traditional stones for deep, layered flavour." },
+        seal: { title: "Sealed & Shipped", desc: "Cured in pure oil, packed leak-proof and shipped fresh across India." }
+    },
+    cta: {
+        eyebrow: "Taste of Home",
+        title: "Bring the flavours of Godavari to your table",
+        subtitle: "Order on WhatsApp in a minute. Freshly made and delivered across India.",
+        whatsapp: "Chat on WhatsApp"
+    },
+    footer: {
+        tagline: "Authentic pickles from the heart of West Godavari, made with love and tradition.",
+        explore: "Explore",
+        reach: "Reach Us",
+        rights: "All rights reserved.",
+        crafted: "Handcrafted in West Godavari, Andhra Pradesh"
+    },
+    catalog: {
+        eyebrow: "The Collection",
+        subtitle: "Small-batch pickles and podis, made fresh to order in West Godavari.",
+        all: "All",
+        search: "Search pickles…",
+        empty: "No items match your search.",
+        items: "items"
+    },
+    product: {
+        back: "Back to Shop",
+        loading: "Loading product details...",
+        notFound: "Product not found",
+        notFoundDesc: "The product you are trying to open is unavailable.",
+        quantities: "Available Quantities",
+        prep: "Authentic Godavari preparation with premium ingredients and traditional spice blends.",
+        fresh: "Freshly prepared with traditional Godavari spices.",
+        bulk: "For bulk orders and gifting packs, contact us on WhatsApp.",
+        orderWhatsapp: "Order on WhatsApp",
+        orderNow: "Order Now",
+        startingFrom: "Starting from",
+        reviews: "reviews",
+        natural: "No preservatives",
+        handmade: "Handmade in small batches",
+        delivery: "Pan-India delivery"
     }
 };

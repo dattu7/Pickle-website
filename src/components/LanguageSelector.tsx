@@ -41,25 +41,25 @@ export default function LanguageSelector() {
                     alignItems: 'center',
                     gap: '6px',
                     padding: '6px 12px',
-                    backgroundColor: open ? 'rgba(255, 255, 255, 0.15)' : 'transparent',
+                    backgroundColor: open ? 'var(--cream-200)' : 'transparent',
                     border: '1px solid transparent',
                     borderRadius: '50px',
                     cursor: 'pointer',
                     transition: 'all 0.2s ease',
-                    color: 'rgba(255, 255, 255, 0.9)',
+                    color: 'var(--ink-soft)',
                     fontSize: '0.9rem',
-                    fontWeight: 500,
+                    fontWeight: 700,
                     outline: 'none',
                     fontFamily: 'inherit'
                 }}
                 onMouseOver={(e) => {
-                    e.currentTarget.style.color = '#ffffff';
+                    e.currentTarget.style.color = 'var(--maroon-800)';
                     if (!open) {
-                        e.currentTarget.style.backgroundColor = 'rgba(255, 255, 255, 0.08)';
+                        e.currentTarget.style.backgroundColor = 'var(--cream-200)';
                     }
                 }}
                 onMouseOut={(e) => {
-                    e.currentTarget.style.color = 'rgba(255, 255, 255, 0.9)';
+                    e.currentTarget.style.color = 'var(--ink-soft)';
                     if (!open) {
                         e.currentTarget.style.backgroundColor = 'transparent';
                     }
@@ -133,12 +133,12 @@ export default function LanguageSelector() {
                             background-color: #f9fafb;
                         }
                         .lang-btn.active {
-                            background-color: #f0fdf4;
-                            color: #166534;
+                            background-color: #fbf4e8;
+                            color: #6f1d23;
                         }
                         .lang-btn.active .lang-icon {
                             background-color: #ffffff;
-                            color: #166534;
+                            color: #6f1d23;
                             box-shadow: 0 1px 3px rgba(0,0,0,0.1);
                         }
                     `}</style>
@@ -171,7 +171,7 @@ export default function LanguageSelector() {
                                     </span>
                                     {lang.label}
                                 </div>
-                                {language === lang.code && <Check size={18} color="#166534" />}
+                                {language === lang.code && <Check size={18} color="#6f1d23" />}
                             </button>
                         ))}
                     </div>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 512" width="1240" height="512" role="img" aria-label="Godavari Pickles">
+  <svg x="0" y="0" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="gpBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7f232a"/>
+      <stop offset="1" stop-color="#3b0f14"/>
+    </linearGradient>
+    <linearGradient id="gpGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0d699"/>
+      <stop offset="0.55" stop-color="#c99a3e"/>
+      <stop offset="1" stop-color="#9c7426"/>
+    </linearGradient>
+    <linearGradient id="gpJar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffbf4"/>
+      <stop offset="1" stop-color="#f3e7d3"/>
+    </linearGradient>
+    <linearGradient id="gpPickle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dd7a4f"/>
+      <stop offset="1" stop-color="#a8401f"/>
+    </linearGradient>
+    <clipPath id="gpJarClip">
+      <path d="M190 182h132c22 0 40 18 40 40v116c0 31-25 56-56 56H206c-31 0-56-25-56-56V222c0-22 18-40 40-40z"/>
+    </clipPath>
+  </defs>
+  <circle cx="256" cy="256" r="256" fill="url(#gpBg)"/>
+  <circle cx="256" cy="256" r="228" fill="none" stroke="url(#gpGold)" stroke-width="7"/>
+  <circle cx="256" cy="256" r="211" fill="none" stroke="#e6c27a" stroke-opacity="0.4" stroke-width="2.5" stroke-dasharray="1 11" stroke-linecap="round"/>
+  <!-- curry-leaf sprig behind the jar -->
+  <path d="M318 170c26-40 64-58 96-58-6 34-30 70-76 84z" fill="#6f8a3a"/>
+  <path d="M322 186c22-24 48-42 80-62" stroke="#3f5422" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M300 160c-2-36 14-64 38-80 10 28 6 62-22 88z" fill="#87a447"/>
+  <!-- jar body -->
+  <path d="M190 182h132c22 0 40 18 40 40v116c0 31-25 56-56 56H206c-31 0-56-25-56-56V222c0-22 18-40 40-40z" fill="url(#gpJar)"/>
+  <g clip-path="url(#gpJarClip)">
+    <path d="M140 286c28-16 56 10 92-2s58-22 90-8 40 8 52 2v130H140z" fill="url(#gpPickle)"/>
+    <circle cx="200" cy="330" r="9" fill="#f0d699" opacity="0.9"/>
+    <circle cx="246" cy="352" r="6" fill="#f0d699" opacity="0.8"/>
+    <circle cx="300" cy="322" r="8" fill="#7f232a" opacity="0.55"/>
+    <circle cx="322" cy="360" r="5" fill="#f0d699" opacity="0.75"/>
+    <rect x="170" y="196" width="14" height="70" rx="7" fill="#ffffff" opacity="0.7"/>
+  </g>
+  <!-- gold star on jar -->
+  <path d="M256 214l7 21 21 7-21 7-7 21-7-21-21-7 21-7z" fill="url(#gpGold)"/>
+  <!-- neck + cloth lid with tie -->
+  <rect x="200" y="164" width="112" height="24" rx="6" fill="#e8d6b8"/>
+  <path d="M184 150c0-14 10-24 24-24h96c14 0 24 10 24 24v6c0 6-4 10-10 10H194c-6 0-10-4-10-10z" fill="url(#gpGold)"/>
+  <path d="M196 170h120" stroke="#7f232a" stroke-width="5" stroke-linecap="round"/>
+  <!-- chilli across the jar -->
+  <path d="M130 404c40 6 92-8 138-44 18-14 34-32 44-50 4 10 2 22-6 34-30 46-92 78-150 76-12 0-22-6-26-16z" fill="#9e1f18" stroke="#fbf4e8" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M312 310c6-12 18-18 30-16" stroke="#4f6b2f" stroke-width="9" stroke-linecap="round" fill="none"/>
+  <path d="M156 396c40 0 86-16 120-44" stroke="#ffffff" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round" fill="none"/>
+</svg>
+  <text x="580" y="290" font-family="Fraunces, 'Playfair Display', Georgia, serif" font-size="168" font-weight="600" fill="#3b0f14" letter-spacing="-3">Godavari</text>
+  <text x="588" y="388" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-size="58" font-weight="700" fill="#9c7426" letter-spacing="26">PICKLES</text>
+</svg>

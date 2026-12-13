@@ -1,7 +1,7 @@
 'use client';
 
 export default function WhatsAppBtn() {
-    const phoneNumber = '9014475499';
+    const phoneNumber = '919553433330';
     const message = 'Hello! I would like to know more about your pickles.';
 
     const handleClick = () => {
@@ -23,7 +23,7 @@ export default function WhatsAppBtn() {
                     display: flex;
                     align-items: center;
                     justify-content: center;
-                    box-shadow: 0 8px 28px rgba(37,211,102,0.45), 0 0 0 0 rgba(37,211,102,0.4);
+                    box-shadow: 0 10px 26px -6px rgba(31,157,85,0.55), 0 0 0 0 rgba(37,211,102,0.4);
                     z-index: 999;
                     border: none;
                     cursor: pointer;
@@ -31,7 +31,7 @@ export default function WhatsAppBtn() {
                     animation: waBounce 2.5s 2s ease-in-out infinite;
                 }
                 @keyframes waBounce {
-                    0%, 100% { box-shadow: 0 8px 28px rgba(37,211,102,0.45), 0 0 0 0 rgba(37,211,102,0.4); }
+                    0%, 100% { box-shadow: 0 10px 26px -6px rgba(31,157,85,0.55), 0 0 0 0 rgba(37,211,102,0.4); }
                     50% { box-shadow: 0 8px 28px rgba(37,211,102,0.45), 0 0 0 14px rgba(37,211,102,0); }
                 }
                 .whatsapp-btn:hover {
@@ -39,7 +39,7 @@ export default function WhatsAppBtn() {
                     box-shadow: 0 14px 40px rgba(37,211,102,0.6);
                     animation: none;
                 }
-                @media (max-width: 850px) {
+                @media (max-width: 960px) {
                     .whatsapp-btn {
                         bottom: 6.5rem;
                         right: 1.25rem;
